@@ -22,4 +22,5 @@ export default function decorate(block) {
   if (paragraphs[2]) {
     paragraphs[2].classList.add('blog-read-time');
   }
+
 }
